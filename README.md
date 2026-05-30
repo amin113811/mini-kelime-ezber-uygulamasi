@@ -1,0 +1,1 @@
+# mini-kelime-ezber-uygulamasi
